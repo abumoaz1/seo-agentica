@@ -85,7 +85,7 @@ The backend is built with Python 3.10+ and uses FastAPI to handle REST requests 
 
 1. **Navigate to the project directory**:
    ```bash
-   cd c:\Users\moazk\Desktop\ai-rag-project
+   cd seo-agentica
    ```
 2. **Create and Activate a Virtual Environment**:
    * **Windows (PowerShell)**:
@@ -149,42 +149,3 @@ python -m src.structured_output
 *Results will save to `data/day2_structured_output.json`.*
 
 ---
-
-## 📤 Push to GitHub (Repo: `seo-agentica`)
-
-A root-level `.gitignore` has been created to prevent configuration, virtual environments, node modules, build outputs, and local guides (e.g., interview preps, notes, templates) from being committed.
-
-### Step-by-Step Git Initialization
-
-To push this codebase to your newly created GitHub repository `seo-agentica`:
-
-1. **Check Untracked Files**:
-   Before staging, run:
-   ```bash
-   git status
-   ```
-   *Ensure that virtual environments (`.venv`), node modules (`node_modules`), build directories (`dist`), and unrelated guide files are omitted from the list.*
-
-2. **Stage files**:
-   ```bash
-   git add .
-   ```
-
-3. **Commit the changes**:
-   Use a descriptive commit message detailing the launch of the project:
-   ```bash
-   git commit -m "feat: initial commit for SEO-Agentica autonomous multi-agent platform"
-   ```
-
-4. **Link and Push to GitHub**:
-   Replace `<your-username>` with your actual GitHub username:
-   ```bash
-   # Rename default branch to main
-   git branch -M main
-
-   # Add the remote repository URL
-   git remote add origin https://github.com/<your-username>/seo-agentica.git
-
-   # Push to main branch
-   git push -u origin main
-   ```
