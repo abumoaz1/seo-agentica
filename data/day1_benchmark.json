@@ -1,0 +1,20 @@
+[
+  {
+    "model": "gemma3:1b",
+    "description": "FAST — Development, testing, quick iterations",
+    "response": "A RAG pipeline retrieves relevant documents from an external knowledge source using techniques like embedding similarity search. It then combines these retrieved chunks with the original prompt to generate more informed and contextualized responses. Finally, this combined text is presented back to the user as a final output.",
+    "tokens": 55,
+    "tokens_per_second": 20.786791392454244,
+    "wall_time_seconds": 10.570404052734375,
+    "success": true
+  },
+  {
+    "model": "phi4-mini",
+    "description": "STRONG — Final generation, reasoning, evaluation",
+    "response": "A Retrieval-Augmented Generation (RAG) pipeline combines retrieval-based methods with generative models to enhance information extraction tasks by first retrieving relevant documents from an external knowledge source and then using the retrieved context as input for a language model like GPT-3 or BERT. The main components include: \n1. A retriever that fetches pertinent data based on user queries.\n2. An augmentation process where this fetched content is fed into a generative AI to produce coherent, informed responses.\n\nThis approach leverages the strengths of both retrieval and generation techniques for improved accuracy in answering complex questions or generating detailed text outputs.",
+    "tokens": 123,
+    "tokens_per_second": 5.96315237250562,
+    "wall_time_seconds": 34.98460555076599,
+    "success": true
+  }
+]

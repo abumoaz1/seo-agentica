@@ -1,0 +1,121 @@
+[
+  {
+    "model": "gemma3:1b",
+    "successes": 3,
+    "failures": 2,
+    "compliance_rate": 60.0,
+    "outputs": [
+      {
+        "run": 1,
+        "components_count": 4,
+        "challenges_count": 11,
+        "confidence": 0.95,
+        "component_names": [
+          "User Query Input",
+          "Query Processing & Embedding",
+          "Retrieval Engine",
+          "Generation Model (LLM)"
+        ]
+      },
+      {
+        "run": 2,
+        "components_count": 4,
+        "challenges_count": 8,
+        "confidence": 0.95,
+        "component_names": [
+          "Query Understanding & Embedding",
+          "Retrieval Engine",
+          "Context Augmentation",
+          "Generation Model"
+        ]
+      },
+      {
+        "run": 3,
+        "error": "Failed to generate valid structured output after 3 attempts.\nLast raw response: {\"pipeline_name\": \"S"
+      },
+      {
+        "run": 4,
+        "error": "Failed to generate valid structured output after 3 attempts.\nLast raw response: {\"pipeline_name\": \"S"
+      },
+      {
+        "run": 5,
+        "components_count": 6,
+        "challenges_count": 7,
+        "confidence": 0.95,
+        "component_names": [
+          "Data Source & Indexing",
+          "Embedding Model",
+          "Query Processing & Retrieval",
+          "Context Augmentation & Filtering",
+          "Generation Model (LLM)",
+          "Post-processing & Evaluation"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "phi4-mini",
+    "successes": 5,
+    "failures": 0,
+    "compliance_rate": 100.0,
+    "outputs": [
+      {
+        "run": 1,
+        "components_count": 3,
+        "challenges_count": 4,
+        "confidence": 0.85,
+        "component_names": [
+          "Retriever",
+          "Retriever",
+          "Generator"
+        ]
+      },
+      {
+        "run": 2,
+        "components_count": 3,
+        "challenges_count": 2,
+        "confidence": 0.85,
+        "component_names": [
+          "Retriever",
+          "Generator",
+          "Knowledge Base"
+        ]
+      },
+      {
+        "run": 3,
+        "components_count": 3,
+        "challenges_count": 3,
+        "confidence": 0.85,
+        "component_names": [
+          "Retriever",
+          "Generator",
+          "Knowledge Base/Database"
+        ]
+      },
+      {
+        "run": 4,
+        "components_count": 4,
+        "challenges_count": 5,
+        "confidence": 0.85,
+        "component_names": [
+          "Retriever",
+          "Retriever Indexer",
+          "Generator",
+          "Retriever Indexer"
+        ]
+      },
+      {
+        "run": 5,
+        "components_count": 4,
+        "challenges_count": 6,
+        "confidence": 0.85,
+        "component_names": [
+          "Retriever",
+          "Generator",
+          "Encoder",
+          "Decoder"
+        ]
+      }
+    ]
+  }
+]
