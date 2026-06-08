@@ -29,6 +29,33 @@ graph TD
 
 ---
 
+## 🖥️ Application Screenshots
+
+Here is the interface of the **SEO-Agentica** web application in action:
+
+### 1. Landing & URL Input
+The modern glassmorphism landing page where you submit a URL to crawl and run through the AI agent pipeline.
+![Landing Page](./public/images/01_hero_input.png)
+
+### 2. Live Agent Console Terminal
+Streams real-time execution logs and updates directly from the running FastAPI server using Server-Sent Events (SSE).
+![Real-time Agent Console](./public/images/02_agent_terminal.png)
+
+### 3. SEO Audit Dashboard
+Displays comprehensive performance scores (structural, metadata, heading, image alt-tag, and link analysis) along with crawl metrics.
+![SEO Audit Dashboard](./public/images/03_audit_dashboard.png)
+
+### 4. Google Search Snippet Preview & JSON-LD Schema Editor
+A side-by-side view showing a search engine snippet comparison (Original vs AI-Optimized) next to an interactive, fully validated JSON-LD schema markup code editor.
+![Search Snippet Preview & Schema Editor](./public/images/04_seo_preview_schema.png)
+
+### 5. SEO Action Checklist & Quality Validation Gate
+An exhaustive actionable recommendations board containing detected semantic gaps, LSI keywords, and checks validated by the supervisor agent to approve the build.
+![Action Checklist & Validation](./public/images/05_checklist_validation.png)
+
+---
+
+
 ## 🛠️ Step-by-Step Setup Guide
 
 Follow these steps to set up and run SEO-Agentica on your local machine.
